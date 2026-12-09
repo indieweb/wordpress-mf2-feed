@@ -4,7 +4,7 @@
 - Tags: microformats, mf2, jf2, rel-alternate, indieweb
 - Requires at least: 5.3
 - Tested up to: 7.2
-- Stable tag: 3.2.0
+- Stable tag: 3.3.0
 - Requires PHP: 7.4
 - License: MIT
 - License URI: http://opensource.org/licenses/MIT
@@ -88,6 +88,13 @@ The plugin is developed on GitHub at [indieweb/wordpress-mf2-feed](https://githu
 ## Changelog
 
 Project actively developed on Github at [indieweb/wordpress-mf2-feed](https://github.com/indieweb/wordpress-mf2-feed). Please file support issues there.
+
+### 3.3.0
+
+* Added a Microformats2 HTML feed (`/feed/mf2-html/`) for single posts and pages, with a `mf2_html_feed_content_type` filter
+* Added a Playground blueprint for the live preview on WordPress.org
+* Tested up to WordPress 7.2
+* Updated the dependencies
 
 ### 3.2.0
 
